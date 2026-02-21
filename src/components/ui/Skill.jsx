@@ -1,13 +1,33 @@
 export default function SkillTab({ icon, label, href }) {
   return (
     <a
-      href={href || "#"}
+      href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex items-center text-sm bg-blue-200 font-satoshi border-dashed border-black border py-1 px-2 rounded-lg skill-inner-shadow self-end text-black"
+      className="
+        group
+        inline-flex
+        items-center
+        gap-2
+        px-3
+        py-1.5
+        rounded-lg
+        border border-dashed border-black
+        bg-blue-100
+        text-sm
+        font-bold
+        text-black
+        font-satoshi
+
+        transition-all
+        duration-200
+        hover:scale-105
+        hover:bg-blue-200
+        hover:shadow-md
+      "
     >
-      <div className="size-4 shrink-0">{icon}</div>
-      <p className="ml-1 text-sm font-bold">{label}</p>
+      <span className="w-4 h-4">{icon}</span>
+      {label}
     </a>
   );
 }
