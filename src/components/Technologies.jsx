@@ -1,4 +1,5 @@
-import Css from "./Svg/Css"
+import AWS from "./Svg/Aws";
+import Bun from "./Svg/Bun";
 import ExpressJs from "./Svg/ExpressJs";
 import Figma from "./Svg/Figma";
 import Github from "./Svg/Github";
@@ -6,59 +7,50 @@ import JavaScript from "./Svg/Javascript";
 import MongoDB from "./Svg/MongoDB";
 import NextJs from "./Svg/Nextjs";
 import NodeJs from "./Svg/Nodejs";
+import PostgreSQL from "./Svg/PostgreSql";
+import Postman from "./Svg/Postman";
 import Prisma from "./Svg/Prisma";
 import ReactIcon from "./Svg/ReactIcon";
+import Shadcn from "./Svg/Shadcn";
 import TailwindCss from "./Svg/Tailwind";
 import TypeScript from "./Svg/Typescript";
 import Vercel from "./Svg/Vercel";
-import Git from "./Svg/Git";
-import Gemini from "./Svg/Gemini"
-
 import SkillTab from "./ui/Skill";
-
-const skills = [
-  { name: "Css", icon: <Css /> , link: "https://www.w3schools.com/css/" },
-  { name: "Next.js", icon: <NextJs />, link: "https://nextjs.org" },
-  { name: "React", icon: <ReactIcon />, link: "https://react.dev" },
-  { name: "Express", icon: <ExpressJs />, link: "https://expressjs.com" },
-  { name: "Gemini", icon: <Gemini />, link: "https://gemini.google.com/" },
-  { name: "Tailwind", icon: <TailwindCss />, link: "https://tailwindcss.com" },
-  { name: "Figma", icon: <Figma />, link: "https://figma.com" },
-  { name: "Git", icon: <Git />, link: "https://git.com" },
-  { name: "GitHub", icon: <Github />, link: "https://github.com" },
-  { name: "JavaScript", icon: <JavaScript />, link: "https://developer.mozilla.org/en-US/docs/Web/JavaScript" },
-  { name: "MongoDB", icon: <MongoDB />, link: "https://mongodb.com" },
-  { name: "Node.js", icon: <NodeJs />, link: "https://nodejs.org" },
-  { name: "Prisma", icon: <Prisma />, link: "https://prisma.io" },
-  { name: "TypeScript", icon: <TypeScript />, link: "https://typescriptlang.org" },
-  { name: "Vercel", icon: <Vercel />, link: "https://vercel.com" },
-];
 
 export default function Technologies() {
   return (
-    <section className="flex justify-center px-6 md:px-12 py-12">
+    <div className="
+      flex flex-col md:flex-row
+      items-center md:items-center
+      gap-8 md:gap-12
+      px-6 md:px-12 py-6
+      justify-center
+    ">
+      <div className="flex flex-col items-start md:items-start">
+        <span className="font-satoshi font-bold text-[#666] text-2xl text-center md:text-left">
+          Skills
+        </span>
 
-      <div className="max-w-2xl w-full mx-auto text-center">
-
-        {/* Heading */}
-        <h2 className="text-2xl font-bold text-[#666] mb-6 font-satoshi">
-          Skills & Technologies
-        </h2>
-
-        {/* Skills Grid */}
-        <div className="flex flex-wrap justify-center gap-3">
-          {skills.map((skill, index) => (
-            <SkillTab
-              key={index}
-              href={skill.link}
-              icon={skill.icon}
-              label={skill.name}
-            />
-          ))}
-
+        <div className="flex flex-wrap justify-start gap-3 max-w-lg md:max-w-xl mt-4">
+          <SkillTab href="https://nextjs.org" icon={<NextJs />} label="Next.js" />
+          <SkillTab href="https://react.dev" icon={<ReactIcon />} label="React.js" />
+          <SkillTab href="https://expressjs.com" icon={<ExpressJs />} label="Express.js" />
+          <SkillTab href="https://aws.amazon.com" icon={<AWS />} label="AWS" />
+          <SkillTab href="https://tailwindcss.com" icon={<TailwindCss />} label="Tailwind CSS" />
+          <SkillTab href="https://figma.com" icon={<Figma />} label="Figma" />
+          <SkillTab href="https://github.com" icon={<Github />} label="Github" />
+          <SkillTab href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" icon={<JavaScript />} label="JavaScript" />
+          <SkillTab href="https://mongodb.com" icon={<MongoDB />} label="MongoDB" />
+          <SkillTab href="https://nodejs.org" icon={<NodeJs />} label="Node.js" />
+          <SkillTab href="https://postgresql.org" icon={<PostgreSQL />} label="PostgreSQL" />
+          <SkillTab href="https://bun.com" icon={<Bun />} label="Bun" />
+          <SkillTab href="https://postman.com" icon={<Postman />} label="Postman" />
+          <SkillTab href="https://prisma.io" icon={<Prisma />} label="Prisma" />
+          <SkillTab href="https://ui.shadcn.com" icon={<Shadcn />} label="Shadcn" />
+          <SkillTab href="https://typescriptlang.org" icon={<TypeScript />} label="TypeScript" />
+          <SkillTab href="https://vercel.com" icon={<Vercel />} label="Vercel" />
         </div>
-
       </div>
-    </section>
+    </div>
   );
 }

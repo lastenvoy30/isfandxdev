@@ -30,7 +30,7 @@ function Hero() {
         </p>
 
         <p className="text-sm md:text-sm text-[#666] mt-4 leading-5 text-justify">
-          Hi there, I’m Isfand, a CS student who loves building things on the
+          Hi there, I'm Isfand, a CS student who loves building things on the
           web. I enjoy creating{" "}
           <b style={{ color: "#000" }}>full-stack applications</b>, exploring
           new technologies, and solving{" "}
