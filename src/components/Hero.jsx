@@ -12,8 +12,16 @@ function Hero() {
         py-6 text-white
       "
     >
-      <div className="max-w-lg md:max-w-xl text-start md:text-left font-satoshi">
-        <h2 className="text-3xl text-[#006EC9] md:text-4xl font-instrument font-bold">
+      <div className="max-w-lg md:max-w-xl text-start md:text-left">
+        <h2
+          className="
+    text-4xl md:text-5xl
+    font-playfair
+    font-bold
+    text-[#006EC9]
+    tracking-tight
+  "
+        >
           Mirza Isfand
         </h2>
 
@@ -22,13 +30,13 @@ function Hero() {
         </p>
 
         <p className="text-sm md:text-sm text-[#666] mt-4 leading-5 text-justify">
-          Hi there, I’m Isfand, a CS student who loves building things on the web.
-          I enjoy creating{" "}
-          <b style={{ color: "#000" }}>full-stack applications</b>, exploring new
-          technologies, and solving{" "}
-          <b style={{ color: "#000" }}>real-world problems</b> through code. In my
-          spare time, I work on personal projects, experiment with new tools, and
-          keep sharpening my development skills.
+          Hi there, I’m Isfand, a CS student who loves building things on the
+          web. I enjoy creating{" "}
+          <b style={{ color: "#000" }}>full-stack applications</b>, exploring
+          new technologies, and solving{" "}
+          <b style={{ color: "#000" }}>real-world problems</b> through code. In
+          my spare time, I work on personal projects, experiment with new tools,
+          and keep sharpening my development skills.
         </p>
 
         <SocialLinks />
