@@ -23,7 +23,7 @@ function SocialLinks() {
       svg: <Linkedin />,
     },
     {
-      href: "mailto:mirzaisfand321@gmail.com",
+      href: "mailto:mirzaisfand321@gmail.com?subject=SubjectLine&body=EmailBody",
       label: "email",
       svg: <Email />,
     },
