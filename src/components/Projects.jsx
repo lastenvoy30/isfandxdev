@@ -20,7 +20,7 @@ export default function Projects() {
             <ProjectCard
               title="Portfolio"
               description="A modern personal portfolio website built with React and Tailwind CSS to showcase my experience, projects, and skills for recruiters and HR professionals."
-              website=""
+              website="https://isfandxdev.vercel.app/"
               github="https://github.com/lastenvoy30/PortfolioV1"
               frameworks={[
                 <FrameworkIcon icon={<ReactIcon />} name="React" />,
