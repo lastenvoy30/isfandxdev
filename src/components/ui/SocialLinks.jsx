@@ -7,8 +7,8 @@ import Email from "../Svg/Email";
 
 function SocialLinks() {
   const items = [
-    {
-      href: "",
+            {
+      href: `${import.meta.env.BASE_URL.replace(/\/$/, "")}/Mirza_Isfand_Resume.pdf`,
       label: "resume",
       svg: <Resume />,
     },
@@ -18,12 +18,12 @@ function SocialLinks() {
       svg: <Github />,
     },
     {
-      href: "https://www.linkedin.com/in/mirza-isfand-0b2279374/",
+      href: "https://www.linkedin.com/in/mirzaisfand/",
       label: "linkedin",
       svg: <Linkedin />,
     },
-    {
-      href: "mailto:mirzaisfand321@gmail.com?subject=SubjectLine&body=EmailBody",
+        {
+      href: "https://mail.google.com/mail/?view=cm&fs=1&to=mirzaisfand321@gmail.com&su=Hello%20Isfand",
       label: "email",
       svg: <Email />,
     },
@@ -41,15 +41,9 @@ function SocialLinks() {
           <li key={it.label}>
             <a
               href={it.href}
-              target={
-                it.href.startsWith("mailto:") || it.href.startsWith("/")
-                  ? "_self"
-                  : "_blank"
-              }
+              target={it.href.startsWith("mailto:") ? "_self" : "_blank"}
               rel={
-                it.href.startsWith("http")
-                  ? "noopener noreferrer"
-                  : undefined
+                it.href.startsWith("mailto:") ? undefined : "noopener noreferrer"
               }
               className="
                 group inline-flex items-center gap-0.5

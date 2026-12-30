@@ -26,17 +26,18 @@ function Hero() {
         </h2>
 
         <p className="text-black text-md md:text-lg font-bold mt-4">
-          Aspiring Full Stack Developer
+          Full Stack Developer
         </p>
 
         <p className="text-sm md:text-sm text-[#666] mt-4 leading-5 text-justify">
-          Hi there, I'm Isfand, a CS student who loves building things on the
-          web. I enjoy creating{" "}
-          <b style={{ color: "#000" }}>full-stack applications</b>, exploring
-          new technologies, and solving{" "}
-          <b style={{ color: "#000" }}>real-world problems</b> through code. In
-          my spare time, I work on personal projects, experiment with new tools,
-          and keep sharpening my development skills.
+          Hi there, I'm Isfand, a BCA student who loves building things on the
+          web. I build{" "}
+          <b style={{ color: "#000" }}>full-stack applications</b> and have
+          worked on projects in{" "}
+          <b style={{ color: "#000" }}>cloud security</b>, machine learning and
+          quantum computing, placing in several hackathons along the way,
+          including 2nd at AAROH, IIIT Delhi. I'm currently looking for a{" "}
+          <b style={{ color: "#000" }}>software development internship</b>.
         </p>
 
         <SocialLinks />
