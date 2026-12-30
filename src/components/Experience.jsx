@@ -1,6 +1,7 @@
 import ExpressJs from "./Svg/ExpressJs";
 import MongoDB from "./Svg/MongoDB";
 import NodeJs from "./Svg/Nodejs";
+import NextJs from "./Svg/Nextjs";
 import ReactIcon from "./Svg/ReactIcon";
 import TypeScript from "./Svg/Typescript";
 import EduTab from "./ui/Edu";
@@ -22,16 +23,17 @@ export default function Experience() {
         </span>
         <EduTab
           title="Google Developer Groups"
-          subtitle="Member"
+          subtitle="Member, Web Development Team"
           year="September 2025 - Present"
           coursework={[
             { name: "React.js", icon: <ReactIcon /> },
-            { name: "MongoDB", icon: <MongoDB /> },
+            { name: "Next.js", icon: <NextJs /> },
             { name: "Typescript", icon: <TypeScript /> },
-            { name: "Express.js", icon: <ExpressJs /> },
             { name: "Node.js", icon: <NodeJs /> },
+            { name: "Express.js", icon: <ExpressJs /> },
+            { name: "MongoDB", icon: <MongoDB /> },
           ]}
-          description="Active member of the Google Developer Group (GDG) Web Development team, working on projects such as a personal portfolio, and a 30-day GitHub commit challenge. Currently learning the MERN stack and have completed React, while strengthening practical development skills and version control through continuous hands-on work from September to present."
+          description="Member of the Web Development Team at Google Developer Groups, Maharaja Surajmal Institute. Completed the team's assigned web development tasks, including a React.js to-do app, deployed this portfolio, and finished a GitHub learning challenge. Went on to build full-stack projects with Next.js, TypeScript and the MERN stack, and placed in several hackathons along the way."
         />
       </div>
     </div>
